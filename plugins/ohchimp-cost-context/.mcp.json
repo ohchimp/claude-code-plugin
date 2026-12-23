@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ohchimp": {
+      "type": "http",
+      "url": "https://api.ohchimp.com/mcp"
+    }
+  }
+}
