@@ -49,6 +49,9 @@ Pass only identifiers. Never send file contents, secrets or code.
   `ambiguous: true` means several resources matched: ask the user which one.
 - A short window (`caveat`, or `days_with_data` well below `days_asked`) is provisional.
   Say so, and prefer the larger of the recommendation and the current setting.
+- A `trend` compares whole weeks and leaves out the unfinished last day and single
+  charges. Quote its `standout_days` (day and amount) beside the direction. When
+  `available` is false, give no direction.
 - `recommended_request` is observed p95 plus headroom, in the unit shown. It is a
   starting point for you and the user to judge, not a requirement. Only Kubernetes workloads
   get one. AWS servers and databases return CPU percent figures and no recommended size.

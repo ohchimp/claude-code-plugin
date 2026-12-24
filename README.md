@@ -38,7 +38,7 @@ No tool changes your infrastructure or opens a pull request.
 
 | Tool | Answers | Source |
 |------|---------|--------|
-| `get_cost_context` | What an AWS service or resource costs, latest day and 30-day trend. One resource needs the detailed AWS cost report (CUR 2.0). Recent Datadog, Snowflake, Anthropic and OpenAI bills, with no trend. No other provider yet | Stored AWS line items, Cost Explorer, vendor bills |
+| `get_cost_context` | What an AWS service or resource costs, latest day and 30-day trend (whole weeks, single charges named and left out). One resource needs the detailed AWS cost report (CUR 2.0). Recent Datadog, Snowflake, Anthropic and OpenAI bills, with no trend. No other provider yet | Stored AWS line items, Cost Explorer, vendor bills |
 | `get_right_size` | p50, p95 and peak, with the data window. Kubernetes workloads also get a recommended request; AWS servers and databases get CPU figures only | Stored daily usage history (basis `observed`) |
 | `get_ownership_context` | The owning team, how that was decided, the team's budget position | Ownership mappings. OhChimp stores no budgets yet, and says so |
 | `get_decision_history` | Plans applied or dismissed (with reason), dismissed pull request warnings, team exemptions and expiry, recorded intents and the bill changes linked to them | Plans, savings ledger, pull request warnings, signal-quality suppressions, cost changelog |

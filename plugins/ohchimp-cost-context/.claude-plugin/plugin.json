@@ -1,6 +1,6 @@
 {
   "name": "ohchimp-cost-context",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Cost, usage, ownership and past decisions from OhChimp, before your agent edits Terraform, Helm or Kubernetes manifests.",
   "author": { "name": "OhChimp", "url": "https://www.ohchimp.com" },
   "homepage": "https://www.ohchimp.com/docs",
